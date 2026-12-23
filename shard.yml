@@ -1,0 +1,10 @@
+name: ara3966
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pricing Scenarios — local scenario simulator for pricing your services with side-by-side comparison and charts (ARA 3966, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3966:
+    main: src/main.cr
